@@ -1,0 +1,29 @@
+{
+  "name": "thiranex-groups-portfolio",
+  "version": "1.0.0",
+  "description": "Full-Stack Modern Portfolio & Company Platform for Thiranex Groups",
+  "main": "server/src/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed"
+  },
+  "keywords": [
+    "thiranex",
+    "portfolio",
+    "fullstack",
+    "react",
+    "express",
+    "mongodb",
+    "nodejs"
+  ],
+  "author": "Thiranex Groups",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
